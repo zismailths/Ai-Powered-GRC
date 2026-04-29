@@ -1,0 +1,23 @@
+# Python​‌​‌​​​​​‌​​​‌‌​​​‌‌​‌‌​​​‌​‌​‌​​‌​​‌‌‌‌​‌​​​‌​​​​‌‌​‌‌‌​​‌‌‌​‌​​​‌‌​‌‌​​​‌‌​‌​‌​​‌‌​​​‌
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data & Database (Exclude runtime generated content)
+data/stage/*
+data/output/*
+database/chroma_db/
+
+# Keep folders but ignore contents
+!data/stage/.gitkeep
+!data/output/.gitkeep
+!database/chroma_db/.gitkeep
+
+# Models (Download separately as per README)
+models/
+
+# OS specific
+.DS_Store
+Thumbs.db

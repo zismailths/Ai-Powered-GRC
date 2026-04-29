@@ -1,0 +1,30 @@
+Information Security Policy
+
+The organization implements an ISMS consistent with NIST CSF, ISO 27001, and SOC 2. Role-based access control (RBAC) ensures least privilege access. MFA is required for all high-privilege accounts. Security logs are retained for a minimum of 12 months. Risk assessments are conducted annually and after system changes. All employees complete annual mandatory security awareness training.
+
+Data Protection & Privacy Policy
+
+Personal data shall be collected only as necessary and processed lawfully, fairly, and transparently. Data subjects may exercise their rights to access, rectify, erase, or restrict processing. Data in transit must be secured with TLS 1.2+; data at rest with AES-256 encryption. Any personal data breaches must be reported to authorities within 72 hours.
+
+Payment Processing Security Policy
+
+Sensitive payment data must not be stored in plaintext. PANs are masked when displayed. The CDE must be isolated via network segmentation. Quarterly vulnerability scans and annual penetration tests are mandatory. Default system passwords must be replaced before production deployment.
+
+Healthcare Data Protection Policy
+
+PHI access is restricted to authorized healthcare personnel. Monthly reviews of PHI access logs are mandatory. PHI must be encrypted at rest and in transit. BAAs are required for all third-party vendors handling PHI. Emergency access protocols must be documented and tested annually.
+
+Vendor Risk Management Policy
+
+All vendors undergo a security and compliance risk assessment prior to engagement. Vendors managing sensitive data must demonstrate ISO 27001 or SOC 2 compliance. Contracts must include clauses for security, confidentiality, and breach notification. Annual reviews of vendor risk posture and performance are required.
+
+Incident Response Policy
+
+The organization maintains a formal IRP consistent with NIST, ISO 27001, and SOC 2 standards. Incidents are classified by severity. The SOC monitors alerts continuously. High-severity incidents are escalated within one hour. Post-incident reviews identify root causes and corrective measures.
+
+Access Control Policy
+
+User accounts must be individually identifiable. Privileged accounts are reviewed quarterly. Access rights must be revoked within 24 hours of employee departure. Password requirements:
+• Minimum 12 characters
+• Enforce complexity (letters, numbers, symbols)
+• Rotate every 90 days

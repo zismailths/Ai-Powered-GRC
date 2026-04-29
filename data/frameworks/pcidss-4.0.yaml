@@ -1,0 +1,47 @@
+objects:​‌​‌​​​​​‌​​​‌‌​​​‌‌​‌‌​​​‌​‌​‌​​‌​​‌‌‌‌​‌​​​‌​​​​‌‌​‌‌‌​​‌‌‌​‌​​​‌‌​‌‌​​​‌‌​‌​‌​​‌‌​​​‌
+  framework:
+    requirement_nodes:
+      - urn: "req:1"
+        ref_id: "1"
+        name: "Install and Maintain Network Security Controls"
+        assessable: false
+        parent_urn: null
+      - urn: "req:1.2"
+        ref_id: "1.2"
+        name: "Network security controls (NSCs) are configured and maintained."
+        assessable: true
+        parent_urn: "req:1"
+        description: "Examine NSC configurations and interviews with responsible personnel to verify that NSCs are configured and maintained."
+      - urn: "req:2"
+        ref_id: "2"
+        name: "Apply Secure Configurations to All System Components"
+        assessable: false
+        parent_urn: null
+      - urn: "req:2.2"
+        ref_id: "2.2"
+        name: "System components are configured securely."
+        assessable: true
+        parent_urn: "req:2"
+        description: "Verify that default passwords are changed and unnecessary services are disabled."
+      - urn: "req:3"
+        ref_id: "3"
+        name: "Protect Stored Account Data"
+        assessable: false
+        parent_urn: null
+      - urn: "req:3.2"
+        ref_id: "3.2"
+        name: "Storage of account data is kept to a minimum."
+        assessable: true
+        parent_urn: "req:3"
+        description: "Examine data retention and disposal policies to verify that account data storage is kept to a minimum."
+      - urn: "req:8"
+        ref_id: "8"
+        name: "Identify Users and Authenticate Access to System Components"
+        assessable: false
+        parent_urn: null
+      - urn: "req:8.3"
+        ref_id: "8.3"
+        name: "Multi-factor authentication (MFA) is implemented."
+        assessable: true
+        parent_urn: "req:8"
+        description: "Verify that MFA is implemented for all non-console administrative access and all remote access to the CDE."

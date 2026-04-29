@@ -1,0 +1,7 @@
+requests​‌​‌​​​​​‌​​​‌‌​​​‌‌​‌‌​​​‌​‌​‌​​‌​​‌‌‌‌​‌​​​‌​​​​‌‌​‌‌‌​​‌‌‌​‌​​​‌‌​‌‌​​​‌‌​‌​‌​​‌‌​​​‌
+sentence-transformers
+chromadb
+pyyaml
+python-docx
+pdfminer.high_level
+google-genai

@@ -1,0 +1,39 @@
+objects:​‌​‌​​​​​‌​​​‌‌​​​‌‌​‌‌​​​‌​‌​‌​​‌​​‌‌‌‌​‌​​​‌​​​​‌‌​‌‌‌​​‌‌‌​‌​​​‌‌​‌‌​​​‌‌​‌​‌​​‌‌​​​‌
+  framework:
+    requirement_nodes:
+      - urn: "iso:A.5.1"
+        ref_id: "A.5.1"
+        name: "Policies for information security"
+        assessable: true
+        parent_urn: null
+        description: "Establish and maintain information security policies aligned with organizational objectives."
+      - urn: "iso:A.5.15"
+        ref_id: "A.5.15"
+        name: "Access control"
+        assessable: true
+        parent_urn: null
+        description: "Implement and maintain access control mechanisms to restrict access to authorized individuals (e.g. MFA, role-based access)."
+      - urn: "iso:A.5.17"
+        ref_id: "A.5.17"
+        name: "Authentication information"
+        assessable: true
+        parent_urn: null
+        description: "Protect authentication information, such as passwords, through encryption and secure storage."
+      - urn: "iso:A.8.10"
+        ref_id: "A.8.10"
+        name: "Information deletion"
+        assessable: true
+        parent_urn: null
+        description: "Ensure sensitive information is securely deleted when no longer required."
+      - urn: "iso:A.8.15"
+        ref_id: "A.8.15"
+        name: "Logging"
+        assessable: true
+        parent_urn: null
+        description: "Enable logging of activities within systems to support monitoring and forensic investigations."
+      - urn: "iso:A.8.20"
+        ref_id: "A.8.20"
+        name: "Networks security"
+        assessable: true
+        parent_urn: null
+        description: "Ensure network security through firewalls, IDS, and access controls."

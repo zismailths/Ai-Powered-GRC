@@ -1,0 +1,372 @@
+ID: A.5.1
+Name: Policies for information security
+Description: This control establishes and maintains information security policies aligned with organizational objectives. Measures include defining scope, setting goals, and ensuring alignment with compliance requirements.
+--------------------------------------------------
+ID: A.5.2
+Name: Information security roles and responsibilities
+Description: This control defines and assigns roles and responsibilities for information security to ensure accountability. Measures include clear documentation of responsibilities, periodic reviews, and enforcement mechanisms.
+--------------------------------------------------
+ID: A.5.3
+Name: Segregation of duties
+Description: This control ensures segregation of duties to reduce the risk of errors, fraud, and unauthorized access. Measures include role separation, access restrictions, and regular audits.
+--------------------------------------------------
+ID: A.5.4
+Name: Management responsibilities
+Description: This control ensures management responsibilities for information security are clearly defined and implemented. Measures include setting objectives, allocating resources, and overseeing compliance.
+--------------------------------------------------
+ID: A.5.5
+Name: Contact with authorities
+Description: This control ensures timely communication with relevant authorities during information security incidents. Measures include establishing contact protocols, maintaining updated contact lists, and assigning responsibilities.
+--------------------------------------------------
+ID: A.5.6
+Name: Contact with special interest groups
+Description: This control facilitates contact with special interest groups to stay informed about security trends and practices. Measures include participation in forums, memberships, and collaborative initiatives.
+--------------------------------------------------
+ID: A.5.7
+Name: Threat intelligence
+Description: This control ensures threat intelligence is developed and maintained to identify and mitigate security risks. Measures include monitoring threat feeds, analyzing trends, and sharing actionable insights.
+--------------------------------------------------
+ID: A.5.8
+Name: Information security in project management
+Description: This control incorporates information security into project management practices. Measures include risk assessments, compliance reviews, and security checkpoints during project lifecycles.
+--------------------------------------------------
+ID: A.5.9
+Name: Inventory of information and other associated assets
+Description: This control ensures an accurate inventory of information and associated assets is maintained. Measures include asset tracking, periodic audits, and classification by sensitivity.
+--------------------------------------------------
+ID: A.5.10
+Name: Acceptable use of information and other associated assets
+Description: This control defines acceptable use of information and associated assets to ensure proper handling. Measures include documented policies, user training, and enforcement mechanisms.
+--------------------------------------------------
+ID: A.5.11
+Name: Return of assets
+Description: This control ensures the secure return of assets when employees or contractors leave or change roles. Measures include checklists, asset tracking, and decommissioning protocols.
+--------------------------------------------------
+ID: A.5.12
+Name: Classification of information
+Description: This control ensures information is classified based on its sensitivity and value to ensure appropriate protection. Measures include classification schemes, access restrictions, and labeling guidelines.
+--------------------------------------------------
+ID: A.5.13
+Name: Labelling of information
+Description: This control ensures consistent labeling of information to reflect its classification and handling requirements. Measures include standardized templates, training, and audits.
+--------------------------------------------------
+ID: A.5.14
+Name: Information transfer
+Description: This control establishes secure processes for transferring information between systems or organizations. Measures include encryption, access controls, and secure transfer protocols.
+--------------------------------------------------
+ID: A.5.15
+Name: Access control
+Description: This control implements and maintains access control mechanisms to restrict access to authorized individuals. Measures include role-based access, multi-factor authentication, and periodic reviews.
+--------------------------------------------------
+ID: A.5.16
+Name: Identity management
+Description: This control ensures identities are managed securely to guarantee accurate and reliable access to systems. Measures include identity verification, lifecycle management, and access provisioning.
+--------------------------------------------------
+ID: A.5.17
+Name: Authentication information
+Description: This control protects authentication information, such as passwords, to prevent unauthorized access. Measures include encryption, secure storage, and periodic password updates.
+--------------------------------------------------
+ID: A.5.18
+Name: Access rights
+Description: This control ensures access rights are regularly reviewed and managed to align with roles and responsibilities. Measures include periodic audits, access revocation, and automated access management.
+--------------------------------------------------
+ID: A.5.19
+Name: Information security in supplier relationships
+Description: This control ensures information security is embedded in supplier relationships and processes. Measures include due diligence, security reviews, and ongoing monitoring.
+--------------------------------------------------
+ID: A.5.20
+Name: Addressing information security within supplier agreements
+Description: This control addresses information security requirements within supplier agreements. Measures include explicit contract clauses, compliance audits, and defined penalties for violations.
+--------------------------------------------------
+ID: A.5.21
+Name: Managing information security in the ICT supply chain
+Description: This control manages information security risks in the ICT supply chain to ensure security of services and components. Measures include risk assessments, supplier evaluations, and incident response protocols.
+--------------------------------------------------
+ID: A.5.22
+Name: Monitor, review and change management of supplier services
+Description: This control ensures supplier services are monitored, reviewed, and adjusted to maintain information security. Measures include service level agreements, periodic reviews, and contract updates.
+--------------------------------------------------
+ID: A.5.23
+Name: Information security for use of cloud services
+Description: This control ensures the secure use of cloud services by addressing associated risks. Measures include data encryption, access controls, and provider compliance reviews.
+--------------------------------------------------
+ID: A.5.24
+Name: Information security incident management planning and preparation
+Description: This control ensures proper planning and preparation for managing information security incidents. Measures include incident response plans, training exercises, and communication protocols.
+--------------------------------------------------
+ID: A.5.25
+Name: Assessment and decision on information security events
+Description: This control establishes processes for assessing and deciding on actions related to information security events. Measures include root cause analysis, risk evaluation, and mitigation plans.
+--------------------------------------------------
+ID: A.5.26
+Name: Response to information security incidents
+Description: This control ensures effective response to information security incidents to minimize impact and recover quickly. Measures include incident reporting, escalation protocols, and containment strategies.
+--------------------------------------------------
+ID: A.5.27
+Name: Learning from information security incidents
+Description: This control ensures lessons learned from information security incidents are documented and implemented to improve processes. Measures include post-incident reviews, action plans, and policy updates.
+--------------------------------------------------
+ID: A.5.28
+Name: Collection of evidence
+Description: This control ensures evidence is collected and preserved during security incidents to support investigations. Measures include chain-of-custody procedures, secure storage, and access controls.
+--------------------------------------------------
+ID: A.5.29
+Name: Information security during disruption
+Description: This control ensures information security is maintained during disruptions to guarantee continuity of operations. Measures include contingency plans, backup systems, and failover mechanisms.
+--------------------------------------------------
+ID: A.5.30
+Name: ICT readiness for business continuity
+Description: This control ensures ICT readiness for business continuity to minimize downtime during disruptions. Measures include testing recovery plans, redundant systems, and disaster recovery sites.
+--------------------------------------------------
+ID: A.5.31
+Name: Legal, statutory, regulatory and contractual requirements
+Description: This control ensures compliance with legal, statutory, regulatory, and contractual information security requirements. Measures include policy reviews, audits, and evidence documentation.
+--------------------------------------------------
+ID: A.5.32
+Name: Intellectual property rights
+Description: This control ensures intellectual property rights are protected through appropriate information security measures. Measures include access restrictions, encryption, and legal agreements.
+--------------------------------------------------
+ID: A.5.33
+Name: Protection of records
+Description: This control ensures records are securely stored and protected to prevent loss or unauthorized access. Measures include retention policies, secure storage, and access controls.
+--------------------------------------------------
+ID: A.5.34
+Name: Privacy and protection of PII
+Description: This control protects privacy and ensures the secure handling of personally identifiable information (PII). Measures include anonymization, encryption, and compliance with privacy laws.
+--------------------------------------------------
+ID: A.5.35
+Name: Independent review of information security
+Description: This control ensures independent reviews of information security to evaluate effectiveness and compliance. Measures include external audits, risk assessments, and follow-up actions.
+--------------------------------------------------
+ID: A.5.36
+Name: Compliance with policies, rules and standards for information security
+Description: This control ensures compliance with all policies, rules, and standards for information security. Measures include regular training, policy reviews, and enforcement mechanisms.
+--------------------------------------------------
+ID: A.5.37
+Name: Documented operating procedures
+Description: This control develops and maintains documented operating procedures to ensure consistency in security practices. Measures include process documentation, version control, and accessibility.
+--------------------------------------------------
+ID: A.6.1
+Name: Screening
+Description: This control ensures the implementation of screening processes to verify the suitability of candidates before employment. Measures include background checks, identity verification, and assessment of qualifications to reduce security risks.
+--------------------------------------------------
+ID: A.6.2
+Name: Terms and conditions of employment
+Description: This control ensures that terms and conditions of employment include information security responsibilities. Measures include explicit clauses about confidentiality, compliance with policies, and consequences for breaches.
+--------------------------------------------------
+ID: A.6.3
+Name: Information security awareness, education and training
+Description: This control ensures that employees receive regular information security awareness, education, and training. Measures include scheduled training sessions, e-learning programs, and simulated phishing exercises.
+--------------------------------------------------
+ID: A.6.4
+Name: Disciplinary process
+Description: This control establishes a disciplinary process to address breaches of information security policies. Measures include clear guidelines, escalation procedures, and consistent enforcement to maintain accountability.
+--------------------------------------------------
+ID: A.6.5
+Name: Responsibilities after termination or change of employment
+Description: This control ensures that responsibilities related to information security are defined and enforced after termination or role changes. Measures include revoking access rights, collecting organizational assets, and conducting exit interviews.
+--------------------------------------------------
+ID: A.6.6
+Name: Confidentiality or non-disclosure agreements
+Description: This control implements confidentiality or non-disclosure agreements to protect sensitive information. Measures include signed agreements at the start of employment, periodic reminders, and enforcement of legal actions in case of violations.
+--------------------------------------------------
+ID: A.6.7
+Name: Remote working
+Description: This control ensures the secure management of information security risks during remote working. Measures include secure access to corporate systems, mandatory use of VPNs, and policies for handling sensitive data remotely.
+--------------------------------------------------
+ID: A.6.8
+Name: Information security event reporting
+Description: This control ensures employees can promptly report information security events. Measures include incident reporting channels, awareness campaigns, and follow-up procedures to investigate and address reported events.
+--------------------------------------------------
+ID: A.7.1
+Name: Physical security perimeters
+Description: This control establishes physical security perimeters to protect critical areas from unauthorized access. Measures include barriers, access controls, and monitoring systems to ensure only authorized individuals can enter.
+--------------------------------------------------
+ID: A.7.2
+Name: Physical entry
+Description: This control ensures physical entry points are controlled and monitored to prevent unauthorized access. Measures include badge systems, security personnel, and visitor logs.
+--------------------------------------------------
+ID: A.7.3
+Name: Securing offices, rooms and facilities
+Description: This control ensures that offices, rooms, and facilities are secured to protect information and resources. Measures include locked doors, restricted areas, and surveillance systems.
+--------------------------------------------------
+ID: A.7.4
+Name: Physical security monitoring
+Description: This control implements physical security monitoring to detect and respond promptly to threats. Measures include CCTV systems, motion detectors, and real-time alerts.
+--------------------------------------------------
+ID: A.7.5
+Name: Protecting against physical and environmental threats
+Description: This control protects systems and resources from physical and environmental threats. Measures include fire suppression systems, temperature controls, and flood prevention barriers.
+--------------------------------------------------
+ID: A.7.6
+Name: Working In secure areas
+Description: This control ensures that secure areas are managed to allow authorized access only. Measures include access control systems, visitor escorts, and activity monitoring.
+--------------------------------------------------
+ID: A.7.7
+Name: Clear desk and clear screen
+Description: This control ensures sensitive information is not left exposed by adopting clear desk and clear screen policies. Measures include locking sensitive documents away and auto-locking screens when not in use.
+--------------------------------------------------
+ID: A.7.8
+Name: Equipment siting and protection
+Description: This control ensures that equipment is positioned and protected to prevent unauthorized access or damage. Measures include secure mounting, locked cabinets, and restricted access areas.
+--------------------------------------------------
+ID: A.7.9
+Name: Security of assets off-premises
+Description: This control ensures assets used or stored off-premises are secured to maintain confidentiality and integrity. Measures include encryption, secure transport, and access tracking.
+--------------------------------------------------
+ID: A.7.10
+Name: Storage media
+Description: This control safeguards storage media to prevent unauthorized access or tampering. Measures include secure storage, encryption, and access restrictions.
+--------------------------------------------------
+ID: A.7.11
+Name: Supporting utilities
+Description: This control ensures that supporting utilities, such as power and cooling systems, are reliable and protected from disruptions. Measures include redundant systems and physical security.
+--------------------------------------------------
+ID: A.7.12
+Name: Cabling security
+Description: This control ensures that cables are secured to prevent unauthorized interception or damage. Measures include protective conduits, proper labeling, and secure routing.
+--------------------------------------------------
+ID: A.7.13
+Name: Equipment maintenance
+Description: This control ensures that equipment is maintained to guarantee proper functioning and prevent failures. Measures include regular servicing, secure maintenance practices, and authorized personnel access.
+--------------------------------------------------
+ID: A.7.14
+Name: Secure disposal or re-use of equipment
+Description: This control ensures the secure disposal or reuse of equipment to protect sensitive information. Measures include data sanitization, physical destruction, and certified disposal processes.
+--------------------------------------------------
+ID: A.8.1
+Name: User end point devices
+Description: This control ensures the protection of endpoint devices such as laptops, desktops, and mobile devices by implementing security measures like endpoint detection, encryption, and secure configurations to minimize risks.
+--------------------------------------------------
+ID: A.8.2
+Name: Privileged access rights
+Description: This control ensures that privileged access rights are granted, managed, and monitored carefully to prevent misuse and enhance security. Measures include role-based access controls, periodic reviews, and strict account management.
+--------------------------------------------------
+ID: A.8.3
+Name: Information access restriction
+Description: This control restricts access to sensitive information based on need-to-know principles. Measures include user authentication, role-based permissions, and regular access reviews.
+--------------------------------------------------
+ID: A.8.4
+Name: Access to source code
+Description: This control secures access to source code by preventing unauthorized viewing, modification, or exposure. Measures include version control, secure repositories, and restricted developer access.
+--------------------------------------------------
+ID: A.8.5
+Name: Secure authentication
+Description: This control implements strong authentication mechanisms, such as multi-factor authentication, to verify user identities and prevent unauthorized access.
+--------------------------------------------------
+ID: A.8.6
+Name: Capacity management
+Description: This control ensures system capacity is managed to provide adequate performance and prevent disruptions. Measures include monitoring resource usage and planning for future needs.
+--------------------------------------------------
+ID: A.8.7
+Name: Protection against malware
+Description: This control deploys measures like antivirus software, threat detection tools, and regular updates to protect systems from malware and malicious attacks.
+--------------------------------------------------
+ID: A.8.8
+Name: Management of technical vulnerabilities
+Description: This control identifies, evaluates, and remediates technical vulnerabilities promptly to minimize security risks. Measures include vulnerability scanning and patch management.
+--------------------------------------------------
+ID: A.8.9
+Name: Configuration management
+Description: This control ensures consistent management of system configurations to maintain security settings and prevent unauthorized changes.
+--------------------------------------------------
+ID: A.8.10
+Name: Information deletion
+Description: This control ensures sensitive information is securely deleted when no longer required to prevent unauthorized recovery or exposure.
+--------------------------------------------------
+ID: A.8.11
+Name: Data masking
+Description: This control protects sensitive information during processing or display by using data masking techniques to obscure data from unauthorized users.
+--------------------------------------------------
+ID: A.8.12
+Name: Data leakage prevention
+Description: This control implements mechanisms to prevent the accidental exposure of sensitive data through email, removable media, or other channels.
+--------------------------------------------------
+ID: A.8.13
+Name: Information backup
+Description: This control ensures critical information is backed up regularly and securely to ensure its availability in case of incidents or disasters.
+--------------------------------------------------
+ID: A.8.14
+Name: Redundancy of information processing facilities
+Description: This control ensures redundancy is built into processing facilities to maintain availability and operations during system failures or emergencies.
+--------------------------------------------------
+ID: A.8.15
+Name: Logging
+Description: This control enables logging of activities within systems to support monitoring, incident detection, and forensic investigations.
+--------------------------------------------------
+ID: A.8.16
+Name: Monitoring activities
+Description: This control ensures the ongoing monitoring of system activities to detect, respond to, and mitigate security threats.
+--------------------------------------------------
+ID: A.8.17
+Name: Clock synchronization
+Description: This control ensures system clocks are synchronized to maintain accurate and consistent timestamps for logs and other critical processes.
+--------------------------------------------------
+ID: A.8.18
+Name: Use of privileged utility programs
+Description: This control restricts and monitors the use of privileged utility programs to prevent misuse and unauthorized actions.
+--------------------------------------------------
+ID: A.8.19
+Name: Installation of software on operational systems
+Description: This control ensures software installation on operational systems is managed securely to prevent vulnerabilities or unauthorized changes.
+--------------------------------------------------
+ID: A.8.20
+Name: Networks security
+Description: This control ensures network security through firewalls, intrusion detection systems, and access controls to protect against unauthorized access and attacks.
+--------------------------------------------------
+ID: A.8.21
+Name: Security of network services
+Description: This control ensures network services are protected to maintain confidentiality, integrity, and availability during use.
+--------------------------------------------------
+ID: A.8.22
+Name: Segregation of networks
+Description: This control implements network segregation to limit the spread of threats and minimize the impact of potential breaches.
+--------------------------------------------------
+ID: A.8.23
+Name: Web filtering
+Description: This control uses web filtering tools to block unauthorized or harmful content from being accessed over the internet.
+--------------------------------------------------
+ID: A.8.24
+Name: Use of cryptography
+Description: This control ensures cryptographic techniques are applied to protect data confidentiality, integrity, and authenticity.
+--------------------------------------------------
+ID: A.8.25
+Name: Secure development life cycle
+Description: This control integrates security into all stages of the development life cycle to ensure systems and applications are built securely.
+--------------------------------------------------
+ID: A.8.26
+Name: Application security requirements
+Description: This control defines and enforces security requirements for applications to safeguard against vulnerabilities.
+--------------------------------------------------
+ID: A.8.27
+Name: Secure system architecture and engineering principles
+Description: This control ensures secure design principles are adopted during the development of system architectures.
+--------------------------------------------------
+ID: A.8.28
+Name: Secure coding
+Description: This control implements secure coding practices to minimize vulnerabilities in developed software.
+--------------------------------------------------
+ID: A.8.29
+Name: Security testing in development and acceptance
+Description: This control ensures security testing is conducted during development and acceptance phases to identify weaknesses.
+--------------------------------------------------
+ID: A.8.30
+Name: Outsourced development
+Description: This control ensures security risks are managed effectively when development is outsourced to third-party vendors.
+--------------------------------------------------
+ID: A.8.31
+Name: Separation of development, test and production environments
+Description: This control ensures development, test, and production environments are segregated to prevent unintended interactions and unauthorized access.
+--------------------------------------------------
+ID: A.8.32
+Name: Change management
+Description: This control ensures changes to systems are managed securely to minimize risks and maintain operational stability.
+--------------------------------------------------
+ID: A.8.33
+Name: Test information
+Description: This control protects test data to prevent the exposure of sensitive or confidential information during testing processes.
+--------------------------------------------------
+ID: A.8.34
+Name: Protection of information systems during audit testing
+Description: This control ensures that systems and data are safeguarded during audits by preventing unauthorized access, data leakage, or disruptions. Measures include using non-production environments, access restrictions, and confidentiality agreements to maintain system security and integrity.
+--------------------------------------------------

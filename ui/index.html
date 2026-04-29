@@ -1,0 +1,152 @@
+<!DOCTYPE html>​‌​‌​​​​​‌​​​‌‌​​​‌‌​‌‌​​​‌​‌​‌​​‌​​‌‌‌‌​‌​​​‌​​​​‌‌​‌‌‌​​‌‌‌​‌​​​‌‌​‌‌​​​‌‌​‌​‌​​‌‌​​​‌
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compliance Mapping Report | Antigravity GRC</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="framework-title">Compliance Audit Report</h1>
+            <p class="subtitle">A hybrid intelligence approach combining localized edge reasoning with global expert alignment.</p>
+        </header>
+
+        <div id="gap-analysis-view">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value" id="stat-total">0</div>
+                    <div class="stat-label">Controls Analyzed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" style="color: var(--status-compliant)" id="stat-compliant">0</div>
+                    <div class="stat-label">Full Compliance</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" style="color: var(--status-partial)" id="stat-partial">0</div>
+                    <div class="stat-label">Partial Gaps</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" style="color: var(--status-noncompliant)" id="stat-noncompliant">0</div>
+                    <div class="stat-label">Critical Risks</div>
+                </div>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="ALL">All Findings</button>
+                <button class="filter-btn" data-filter="COMPLIANT">Compliant</button>
+                <button class="filter-btn" data-filter="PARTIALLY COMPLIANT">Partial</button>
+                <button class="filter-btn" data-filter="NON-COMPLIANT">Non-Compliant</button>
+            </div>
+
+            <div class="findings-list" id="findings-container">
+                <!-- Injected findings -->
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script>
+        function renderDashboard(data) {
+            if (!data) return;
+            
+            const meta = data.metadata;
+            const findings = data.findings;
+
+            document.getElementById('framework-title').textContent = `${meta.framework} Audit Report`;
+            document.getElementById('stat-total').textContent = meta.total_controls;
+            document.getElementById('stat-compliant').textContent = meta.compliant_count;
+            document.getElementById('stat-partial').textContent = meta.partial_count;
+            document.getElementById('stat-noncompliant').textContent = meta.non_compliant_count;
+
+            const container = document.getElementById('findings-container');
+            container.innerHTML = '';
+
+            findings.forEach((f, index) => {
+                const item = document.createElement('div');
+                item.className = 'finding-item';
+                item.dataset.status = f.status;
+                
+                const displayStatus = f.status === "PARTIALLY COMPLIANT" ? "PARTIAL" : f.status;
+                const statusClass = f.status === "PARTIALLY COMPLIANT" ? "status-PARTIALLY" : `status-${f.status}`;
+
+                item.innerHTML = `
+                    <div class="finding-header">
+                        <div class="finding-id">${f.id}</div>
+                        <div class="finding-name">${f.name} <span class="model-tag">${f.local_model}</span></div>
+                        <div class="status-badge ${statusClass}">${displayStatus}</div>
+                        <div class="finding-score">${f.score.toFixed(2)}</div>
+                    </div>
+                    <div class="details">
+                        <div class="detail-grid">
+                            <div class="detail-section">
+                                <h4>Expert Rationale</h4>
+                                <div class="detail-content">${f.rationale}</div>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Remediation Steps</h4>
+                                <div class="detail-content">
+                                    <ol>
+                                        ${f.recommendation.map(r => `<li>${r}</li>`).join('')}
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="detail-grid" style="margin-top: 1.5rem">
+                            <div class="detail-section">
+                                <h4>Identified Gaps</h4>
+                                <div class="detail-content">
+                                    <ul>
+                                        ${f.gaps.map(g => `<li>${g}</li>`).join('')}
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4>References</h4>
+                                <div class="detail-content">
+                                    ${(f.references || []).map(r => `<span class="reference-pill">${r}</span>`).join('')}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                item.querySelector('.finding-header').onclick = () => item.classList.toggle('open');
+                container.appendChild(item);
+            });
+        }
+
+        // Filtering logic
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.onclick = () => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                const filter = btn.dataset.filter;
+                document.querySelectorAll('.finding-item').forEach(item => {
+                    if (filter === 'ALL' || item.dataset.status === filter) {
+                        item.style.display = 'flex';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            };
+        });
+
+        // Initialize from global variable
+        if (window.auditData) {
+            renderDashboard(window.auditData);
+        } else {
+            // Try fetching if opened via server
+            fetch('gap_analysis_results.json')
+                .then(r => r.json())
+                .then(data => renderDashboard(data))
+                .catch(e => console.error("No local data.js or server fetch possible. Run generate_dashboard.py."));
+        }
+    </script>
+</body>
+</html>
