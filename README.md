@@ -5,7 +5,7 @@ This guide provides a comprehensive overview of the **GRC AI Agent**, its archit
 ---
 
 ## 🌟 1. Project Overview
-The **GRC AI Agent** is a professional-grade compliance auditing tool designed to automate "Gap Analysis." It evaluates internal organizational policies (PDF/DOCX) against industry-standard compliance frameworks like **ISO 27001** and **PCI DSS 4.0**.
+The **GRC AI Agent** is an AI-Driven Adaptive Compliance and Governance Assessment Framework Using Retrieval-Augmented Generation (RAG). It evaluates internal organizational policies (PDF/DOCX) against industry-standard compliance frameworks like **ISO 27001** and **PCI DSS 4.0**.
 
 ### The Hybrid Advantage
 The system utilizes a **Hybrid LLM Pipeline**:
