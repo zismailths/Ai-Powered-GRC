@@ -5,7 +5,7 @@ This guide provides a comprehensive overview of the **GRC AI Agent**, its archit
 ---
 
 ## 🌟 1. Project Overview
-The **GRC AI Agent** is an AI-Driven Adaptive Compliance and Governance Assessment Framework Using Retrieval-Augmented Generation (RAG). It evaluates internal organizational policies (PDF/DOCX) against industry-standard compliance frameworks like **ISO 27001** and **PCI DSS 4.0**.
+The **AI-Driven Adaptive Compliance and Governance Assessment Framework Using Retrieval-Augmented Generation (RAG) and Semantic Embeddings** is an AI-Driven Adaptive Compliance and Governance Assessment Framework Using Retrieval-Augmented Generation (RAG). It evaluates internal organizational policies (PDF/DOCX) against industry-standard compliance frameworks like **ISO 27001** and **PCI DSS 4.0**.
 
 ### The Hybrid Advantage
 The system utilizes a **Hybrid LLM Pipeline**:
